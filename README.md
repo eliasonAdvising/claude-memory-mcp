@@ -8,7 +8,7 @@ A Model Context Protocol (MCP) server that provides persistent memory for Claude
 
 ```bash
 # Clone to a permanent location (e.g., ~/tools or /opt)
-git clone https://github.com/ianeliason/claude-memory-mcp.git ~/tools/claude-memory-mcp
+git clone https://github.com/eliasonAdvising/claude-memory-mcp.git ~/tools/claude-memory-mcp
 cd ~/tools/claude-memory-mcp
 uv sync
 ```
